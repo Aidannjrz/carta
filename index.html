@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f9dce7">
+<title>Para mi chinita ♡</title>
+<style>
+:root{color-scheme:light;--ink:#653449;--berry:#b8557a;--rose:#d98ca8;--paper:#fffaf7}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100svh;overflow-x:hidden;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:radial-gradient(ellipse at 50% 35%,#fff4f7 0%,#fbe4ed 42%,#f5cbdc 100%)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:repeating-linear-gradient(45deg,transparent,transparent 4px,#fff 4px,#fff 5px)}
+main{position:relative;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:42px 20px;z-index:1}
+.heartfield{position:fixed;inset:0;pointer-events:none;overflow:hidden}.float{position:absolute;color:#d98ca8;opacity:.31;font-size:clamp(14px,3vw,30px);animation:drift 8s ease-in-out infinite alternate}.float:nth-child(2n){color:#bd6589;opacity:.21}.float:nth-child(3n){font-size:13px}
+@keyframes drift{to{transform:translate(8px,-19px) rotate(12deg)}}
+.scene{width:min(100%,440px);text-align:center;position:relative;transition:opacity .35s,transform .6s}
+.eyebrow{font-family:system-ui,sans-serif;font-size:.72rem;letter-spacing:.27em;text-transform:uppercase;color:#a85878;font-weight:600;margin:0 0 13px}.scene h1{font-size:clamp(1.95rem,7vw,3rem);font-weight:400;letter-spacing:-.055em;line-height:1.08;margin:0 0 37px}.scene h1 i{font-weight:400;color:#b8557a}
+.envelope-button{position:relative;display:block;width:100%;border:0;padding:0;background:none;cursor:pointer;color:inherit;text-align:left;perspective:1000px;-webkit-tap-highlight-color:transparent;outline-offset:10px;border-radius:13px}
+.envelope{position:relative;width:100%;aspect-ratio:1.58;background:#e6a7ba;border-radius:10px;box-shadow:0 22px 45px #9b416936,0 2px 8px #9b41691c;isolation:isolate;transform-origin:center;transition:transform .35s}
+.envelope-button:hover .envelope{transform:translateY(-5px) rotate(-1deg)}.envelope-button:active .envelope{transform:scale(.98)}
+.insert{position:absolute;inset:5% 7% 11%;background:linear-gradient(145deg,#fffaf9,#fff2ef);border-radius:5px;box-shadow:0 -3px 12px #813b4522;z-index:1;transition:transform 1s .15s cubic-bezier(.2,.9,.2,1)}
+.flap{position:absolute;inset:0;background:linear-gradient(168deg,#f5bed0,#e5a0b7);clip-path:polygon(0 0,100% 0,50% 53%);z-index:5;transform-origin:top;transition:transform .7s cubic-bezier(.4,0,.2,1),z-index 0s .35s;filter:drop-shadow(0 3px 2px #9448672a)}
+.front{position:absolute;inset:0;z-index:3;border-radius:10px;background:linear-gradient(30deg,#e7a6bd,#f6c2d0);clip-path:polygon(0 0,50% 54%,100% 0,100% 100%,0 100%)}
+.fold{position:absolute;inset:0;z-index:4;border-radius:10px;background:linear-gradient(9deg,#f1b2c6,#f9d0dc);clip-path:polygon(0 100%,50% 46%,100% 100%)}
+.seal{position:absolute;z-index:6;top:39%;left:50%;transform:translate(-50%,-50%) rotate(-9deg);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:radial-gradient(circle at 35% 27%,#d87595,#ad446e);box-shadow:0 3px 6px #87344c3b,inset 0 0 0 3px #e693af70,inset 0 0 0 5px #b34b75;color:#fff0f5;font-size:25px;transition:opacity .18s}
+.address{position:absolute;z-index:7;bottom:11%;left:9%;right:8%;font-size:clamp(1rem,4.5vw,1.28rem);line-height:1.5;color:#733c53;transform:rotate(-1deg)}.address strong{font-weight:normal;color:#9a5970;font-style:italic;font-size:.86em}
+.hint{font-family:system-ui,sans-serif;color:#985876;font-size:.94rem;margin:27px 0 0}.hint span{display:inline-block;margin-right:5px;animation:pulse 2.4s infinite}.opening .flap{transform:rotateX(180deg);z-index:0}.opening .seal{opacity:0}.opening .insert{transform:translateY(-52%)}.opening .address{opacity:.35}.opening{pointer-events:none}
+@keyframes pulse{50%{transform:scale(1.2)}}
+.opening .hint{opacity:0}.gone{opacity:0;transform:translateY(-15px) scale(.96);pointer-events:none}
+.letter{position:relative;display:none;width:min(100%,620px);margin:0 auto;background:var(--paper);padding:clamp(29px,7vw,60px) clamp(27px,7vw,60px);border-radius:3px 3px 8px 8px;box-shadow:0 24px 65px #bc658a35,0 2px 5px #cf9eae35;text-align:center;opacity:0;transform:translateY(38px) rotate(-1deg);transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .7s}
+.letter:before{position:absolute;content:"";inset:11px;border:1px solid #edc4d3;border-radius:3px;pointer-events:none}.letter:after{content:"";position:absolute;width:7px;height:7px;right:11px;top:11px;background:#e8a6bd;transform:rotate(45deg)}
+.letter.visible{opacity:1;transform:none}.ornament{font-size:2.1rem;color:#cb7495;line-height:1;margin-bottom:13px}.letter-header{font-weight:400;font-size:clamp(2rem,7vw,3rem);line-height:1.1;letter-spacing:-.045em;color:#ab4e73;margin:0 0 23px;font-style:italic}
+.message{font-size:clamp(1.12rem,4.4vw,1.29rem);line-height:1.75;text-align:left;margin:0;white-space:pre-wrap;color:#62404b}.signature{font-size:1.3rem;font-style:italic;color:#b8557a;margin:27px 0 10px}.divider{display:flex;align-items:center;justify-content:center;gap:12px;color:#c77a99;font-size:18px;margin-top:22px}.divider:before,.divider:after{content:"";height:1px;width:45px;background:#edc4d3}
+.controls{display:flex;justify-content:center;gap:10px;margin-top:24px;flex-wrap:wrap}.controls button{border:1px solid #e5aec3;border-radius:30px;padding:9px 15px;background:#fff4f7;color:#9c4d6b;font:500 .83rem system-ui,sans-serif;cursor:pointer;min-height:42px}.controls button:hover{background:#fbe3ed}
+.burst{position:fixed;z-index:10;color:#ca6890;font-size:18px;pointer-events:none;animation:burst 1.35s ease-out forwards}
+@keyframes burst{0%{transform:translate(-50%,-50%) scale(.5);opacity:1}100%{transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) rotate(var(--r)) scale(.1);opacity:0}}
+@media (max-width:480px){main{padding:30px 19px}.scene h1{margin-bottom:30px}.seal{width:42px;height:42px}.letter{padding:34px 28px}.letter-header{margin-bottom:18px}.controls{gap:8px;margin-top:19px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+.scene .lost-title{font-size:clamp(2.15rem,7.8vw,3rem);font-weight:600;color:#a32f66;line-height:1.13;letter-spacing:-.05em;margin:0 0 40px;text-shadow:0 1px 0 #fff7fa}
+</style>
+</head>
+<body>
+<div class="heartfield" aria-hidden="true"></div>
+<main>
+<section id="scene" class="scene">
+<h1 class="lost-title">Se te perdió esto chinita</h1>
+<button id="open" class="envelope-button" aria-label="Abrir la carta">
+<div class="envelope" aria-hidden="true"><div class="insert"></div><div class="front"></div><div class="fold"></div><div class="flap"></div><div class="seal">♥</div><div class="address"><strong>De:</strong> Tu novio<br><strong>Para:</strong> Mi chinita&lt;3</div></div>
+</button>
+
+</section>
+<article id="letter" class="letter" aria-label="Carta de tu novio">
+<div class="ornament" aria-hidden="true">♡</div>
+<h2 class="letter-header" id="letter-title" tabindex="-1">Mi chinita</h2>
+<p class="message">Hola chinita, te amo mucho y perdón por las faltas de respeto de las reglas que hice en la relación y a ti, sé que no es justo y es grosero, perdóname por eso y sé que con el tiempo lo podré remediar, pero sabes que te amo demasiado, todo lo que hacemos lo hacemos porque somos una pareja hermosa, perfecta, porque tendremos un futuro hermosa si Dios quiere, pero si amor, es lo mejor que puedo hacer a distancia amor pero si, te amo mucho chinita petiota</p>
+<p class="signature">Con amor, tu novio ♡</p>
+<div class="divider" aria-hidden="true">♥</div>
+<div class="controls"><button id="music" type="button" aria-pressed="false">♫ Reproducir música</button><button id="close" type="button">Cerrar carta</button></div>
+</article>
+</main>
+<audio id="song" preload="metadata"></audio>
+<script>
+// CONFIGURACIÓN DE LA MÚSICA
+// Cambia este valor por el segundo exacto desde el cual debe sonar.
+// Ejemplos: 15 = 0:15, 32 = 0:32, 75 = 1:15.
+const INICIO_CANCION = 16;
+const ARCHIVO_MP3 = 'music.mp3';
+
+const scene=document.querySelector('#scene'),letter=document.querySelector('#letter'),open=document.querySelector('#open'),song=document.querySelector('#song'),music=document.querySelector('#music'),close=document.querySelector('#close');
+// La canción no se reproduce al cargar la página.
+song.src = ARCHIVO_MP3 + '#t=' + INICIO_CANCION;
+let cartaAbierta = false;
+function reproducirDesdeInicio() {
+  try { song.currentTime = INICIO_CANCION; } catch (e) {}
+  // Se ejecuta directamente durante el toque del usuario, incluso en móviles.
+  song.play().catch(updateMusic);
+}
+const field=document.querySelector('.heartfield');
+[[7,12],[85,8],[15,29],[91,38],[6,63],[78,82],[15,91],[93,67],[43,7],[55,92],[77,25],[27,73],[3,43],[95,93],[34,16],[66,14]].forEach(([x,y],i)=>{const h=document.createElement('span');h.className='float';h.textContent=i%3?'♡':'♥';h.style.cssText='left:'+x+'%;top:'+y+'%;animation-delay:-'+(i*.53)+'s;transform:rotate('+((i*37)%48-24)+'deg)';field.append(h)});
+function updateMusic(){const playing=!song.paused;music.textContent=playing?'♫ Pausar música':'♫ Reproducir música';music.setAttribute('aria-pressed',String(playing))}
+song.addEventListener('play',updateMusic);song.addEventListener('pause',updateMusic);song.addEventListener('error',updateMusic);
+song.addEventListener('ended',()=>{if(cartaAbierta) reproducirDesdeInicio();});
+song.volume=.55;
+function hearts(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const rect=open.getBoundingClientRect();for(let i=0;i<20;i++){const h=document.createElement('span');h.className='burst';h.textContent=i%2?'♡':'♥';const a=i*2.4+0.3,d=80+Math.random()*220;h.style.cssText='left:'+(rect.left+rect.width/2)+'px;top:'+(rect.top+rect.height/2)+'px;--x:'+Math.cos(a)*d+'px;--y:'+ (Math.sin(a)*d-100)+'px;--r:'+(Math.random()*160-80)+'deg';document.body.append(h);setTimeout(()=>h.remove(),1600)}}
+open.addEventListener('click',()=>{if(scene.classList.contains('opening'))return;scene.classList.add('opening');cartaAbierta=true;reproducirDesdeInicio();hearts();const reduced=matchMedia('(prefers-reduced-motion:reduce)').matches;setTimeout(()=>{scene.classList.add('gone');setTimeout(()=>{scene.style.display='none';letter.style.display='block';requestAnimationFrame(()=>requestAnimationFrame(()=>{letter.classList.add('visible');document.querySelector('#letter-title').focus({preventScroll:true});}));},reduced?0:320)},reduced?0:850)});
+music.addEventListener('click',()=>{if(!cartaAbierta)return;if(song.paused)song.play().catch(updateMusic);else song.pause()});
+close.addEventListener('click',()=>{cartaAbierta=false;song.pause();try{song.currentTime=INICIO_CANCION;}catch(e){}letter.classList.remove('visible');setTimeout(()=>{letter.style.display='none';scene.style.display='block';scene.classList.remove('opening','gone');open.focus({preventScroll:true});},350)});
+</script>
+</body>
+</html>
